@@ -38,7 +38,7 @@
 
 ### 1. Calc Vision Cloner & Live Formulas
 
-https://github.com/user-attachments/assets/643a6dca-3586-4eb2-a9d9-3477d6743df9
+https://github.com/user-attachments/assets/533e1d12-76a4-4287-a08f-c5bbafe284ed
 
 ### 2. Writer Autonomous Layout Engine
 
@@ -46,7 +46,7 @@ https://github.com/user-attachments/assets/5dbae7ba-8689-4b9a-80f1-f183231b1046
 
 ### 3. Multi-Modal Sidebar & Voice Workflow
 
-https://github.com/user-attachments/assets/533e1d12-76a4-4287-a08f-c5bbafe284ed
+https://github.com/user-attachments/assets/643a6dca-3586-4eb2-a9d9-3477d6743df9
 
 ---
 
