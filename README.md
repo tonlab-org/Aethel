@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/tonlab-org/aethel"><img src="https://img.shields.io/badge/version-v2.0.0-blue.svg" alt="Version v2.0.0" /></a>
+  <a href="https://github.com/tonlab-dev/aethel"><img src="https://img.shields.io/badge/version-v2.0.0-blue.svg" alt="Version v2.0.0" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MPL--2.0%20%2F%20LGPLv3-green.svg" alt="License: MPL-2.0 / LGPLv3" /></a>
   <img src="https://img.shields.io/badge/python-3%20stdlib%20(zero%20pip%20deps)-brightgreen.svg" alt="Python 3 stdlib (Zero pip deps)" />
   <img src="https://img.shields.io/badge/libreoffice-Writer%20%26%20Calc-orange.svg" alt="LibreOffice Writer & Calc" />
@@ -19,7 +19,7 @@
 </p>
 
 <p align="center">
-  🌐 <strong>English</strong> <em>(Additional translations coming soon)</em>
+  🌐 <strong>English</strong> | <a href="docs/README.de.md">Deutsch</a> | <a href="docs/README.fr.md">Français</a> | <a href="docs/README.es.md">Español</a> | <a href="docs/README.it.md">Italiano</a> | <a href="docs/README.pt.md">Português</a> | <a href="docs/README.ro.md">Română</a> | <a href="docs/README.ru.md">Русский</a> | <a href="docs/README.zh.md">简体中文</a> | <a href="docs/README.ja.md">日本語</a>
 </p>
 
 <p align="center">
@@ -36,27 +36,17 @@
 <a id="-hero-demo-videos"></a>
 ## 📽️ Hero Demo Videos
 
+### 1. Calc Vision Cloner & Live Formulas
 
 https://github.com/user-attachments/assets/643a6dca-3586-4eb2-a9d9-3477d6743df9
 
-
+### 2. Writer Autonomous Layout Engine
 
 https://github.com/user-attachments/assets/5dbae7ba-8689-4b9a-80f1-f183231b1046
 
-
+### 3. Multi-Modal Sidebar & Voice Workflow
 
 https://github.com/user-attachments/assets/533e1d12-76a4-4287-a08f-c5bbafe284ed
-
-
-
-### 1. Calc Vision Cloner & Live Formulas
-<!-- Drag & drop Video 1 .mp4 here -->
-
-### 2. Writer Autonomous Layout Engine
-<!-- Drag & drop Video 2 .mp4 here -->
-
-### 3. Multi-Modal Sidebar & Voice Workflow
-<!-- Drag & drop Video 3 .mp4 here -->
 
 ---
 
@@ -156,7 +146,7 @@ Fine-tuned temperature profiles and system instructions engineered for office au
 
 ### Step 1: Install the Extension (`Aethel.oxt`)
 
-Download the latest `Aethel.oxt` from [GitHub Releases](https://github.com/tonlab-org/aethel/releases).
+Download the latest `Aethel.oxt` from [GitHub Releases](https://github.com/tonlab-dev/aethel/releases).
 
 #### Option A: Graphical Installation (All Platforms)
 1. Open **LibreOffice Writer** or **Calc**.
