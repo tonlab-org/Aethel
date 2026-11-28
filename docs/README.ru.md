@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/tonlab-dev/aethel"><img src="https://img.shields.io/badge/version-v2.0.0-blue.svg" alt="Version v2.0.0" /></a>
+  <a href="https://github.com/tonlab-org/aethel"><img src="https://img.shields.io/badge/version-v2.0.0-blue.svg" alt="Version v2.0.0" /></a>
   <a href="../LICENSE"><img src="https://img.shields.io/badge/license-MPL--2.0%20%2F%20LGPLv3-green.svg" alt="License: MPL-2.0 / LGPLv3" /></a>
   <img src="https://img.shields.io/badge/python-3%20stdlib%20(zero%20pip%20deps)-brightgreen.svg" alt="Python 3 stdlib (Zero pip deps)" />
   <img src="https://img.shields.io/badge/libreoffice-Writer%20%26%20Calc-orange.svg" alt="LibreOffice Writer & Calc" />
@@ -19,7 +19,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/tonlab-dev/aethel/releases/latest/download/Aethel.oxt"><img src="https://img.shields.io/badge/Download-Aethel.oxt%20v2.0.0-00B4D8?style=for-the-badge&logo=libreoffice&logoColor=white" alt="Download Aethel.oxt v2.0.0" /></a>&nbsp;&nbsp;<a href="https://github.com/tonlab-dev/aethel/releases"><img src="https://img.shields.io/badge/All%20Releases-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="All Releases" /></a>
+  <a href="https://github.com/tonlab-org/aethel/releases/latest/download/Aethel.oxt"><img src="https://img.shields.io/badge/Download-Aethel.oxt%20v2.0.0-00B4D8?style=for-the-badge&logo=libreoffice&logoColor=white" alt="Download Aethel.oxt v2.0.0" /></a>&nbsp;&nbsp;<a href="https://github.com/tonlab-org/aethel/releases"><img src="https://img.shields.io/badge/All%20Releases-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="All Releases" /></a>
 </p>
 
 <p align="center">
@@ -150,7 +150,7 @@ https://github.com/user-attachments/assets/533e1d12-76a4-4287-a08f-c5bbafe284ed
 
 ### Шаг 1: Установка расширения (`Aethel.oxt`)
 
-Скачайте [`Aethel.oxt` (Прямая ссылка)](https://github.com/tonlab-dev/aethel/releases/latest/download/Aethel.oxt) или выберите версию на странице [GitHub Releases](https://github.com/tonlab-dev/aethel/releases).
+Скачайте [`Aethel.oxt` (Прямая ссылка)](https://github.com/tonlab-org/aethel/releases/latest/download/Aethel.oxt) или выберите версию на странице [GitHub Releases](https://github.com/tonlab-org/aethel/releases).
 
 #### Вариант A: Графическая установка (Все платформы)
 1. Откройте **LibreOffice Writer** или **Calc**.
