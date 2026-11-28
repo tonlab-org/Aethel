@@ -1,0 +1,5 @@
+# Project Aethel Backend: ZERO third-party pip dependencies required.
+# Pure Python 3 standard library:
+# - http.server (ThreadingHTTPServer, BaseHTTPRequestHandler)
+# - urllib.request, urllib.error, urllib.parse
+# - json, threading, time, re, base64, dataclasses, socket

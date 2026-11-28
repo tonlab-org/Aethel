@@ -1,0 +1,2 @@
+Project Aethel: Local-First Multi-Modal AI Assistant Engine and Autonomous Workspace for LibreOffice.
+Powered by local LLMs, vision transformers, DNA memory logs, and smart keyword RAG.

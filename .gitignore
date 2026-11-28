@@ -1,0 +1,37 @@
+# Backups
+_backups/
+**/_backups/
+
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Temporary, scratch, and log files
+*.tmp
+*.log
+scratch/
+
+# Internal reports & audits
+CODE_AUDIT_REPORT.md
+
+# Virtual environments & local env configs
+.venv/
+venv/
+.env
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Video demo recordings (upload via GitHub Releases or Web UI drag-and-drop)
+*.mp4
+*.mov
+*.avi
+*.webm
+
+# Compiled extensions & build output (publish via GitHub Releases)
+Aethel/dist/
+dist/
+*.oxt
