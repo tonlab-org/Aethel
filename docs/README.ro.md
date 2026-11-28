@@ -2,7 +2,7 @@
   <img src="assets/aethel-logo.gif" width="160" alt="Project Aethel Animated Logo" />
 </p>
 
-<h1 align="center">Project Aethel</h1>
+<h1 align="center">Aethel</h1>
 
 <p align="center">
   <strong>Spațiu de lucru AI multimodal și local pentru LibreOffice Writer & Calc</strong>
