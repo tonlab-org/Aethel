@@ -19,6 +19,10 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/tonlab-dev/aethel/releases/latest/download/Aethel.oxt"><img src="https://img.shields.io/badge/Download-Aethel.oxt%20v2.0.0-00B4D8?style=for-the-badge&logo=libreoffice&logoColor=white" alt="Download Aethel.oxt v2.0.0" /></a>&nbsp;&nbsp;<a href="https://github.com/tonlab-dev/aethel/releases"><img src="https://img.shields.io/badge/All%20Releases-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="All Releases" /></a>
+</p>
+
+<p align="center">
   🌐 <a href="../README.md">English</a> | <strong>Deutsch</strong> | <a href="README.fr.md">Français</a> | <a href="README.es.md">Español</a> | <a href="README.it.md">Italiano</a> | <a href="README.pt.md">Português</a> | <a href="README.ro.md">Română</a> | <a href="README.ru.md">Русский</a> | <a href="README.zh.md">简体中文</a> | <a href="README.ja.md">日本語</a>
 </p>
 
@@ -146,7 +150,7 @@ Maßgeschneiderte Temperaturprofile und Systemanweisungen für den Büroalltag:
 
 ### Schritt 1: Extension (`Aethel.oxt`) installieren
 
-Laden Sie das aktuelle Release `Aethel.oxt` von [GitHub Releases](https://github.com/tonlab-dev/aethel/releases) herunter.
+Laden Sie [`Aethel.oxt` (Direktdownload)](https://github.com/tonlab-dev/aethel/releases/latest/download/Aethel.oxt) herunter oder durchsuchen Sie alle Versionen auf [GitHub Releases](https://github.com/tonlab-dev/aethel/releases).
 
 #### Option A: Grafische Installation (Alle Plattformen)
 1. Öffnen Sie **LibreOffice Writer** oder **Calc**.

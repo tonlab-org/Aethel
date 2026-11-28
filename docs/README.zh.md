@@ -19,6 +19,10 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/tonlab-dev/aethel/releases/latest/download/Aethel.oxt"><img src="https://img.shields.io/badge/Download-Aethel.oxt%20v2.0.0-00B4D8?style=for-the-badge&logo=libreoffice&logoColor=white" alt="Download Aethel.oxt v2.0.0" /></a>&nbsp;&nbsp;<a href="https://github.com/tonlab-dev/aethel/releases"><img src="https://img.shields.io/badge/All%20Releases-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="All Releases" /></a>
+</p>
+
+<p align="center">
   🌐 <a href="../README.md">English</a> | <a href="README.de.md">Deutsch</a> | <a href="README.fr.md">Français</a> | <a href="README.es.md">Español</a> | <a href="README.it.md">Italiano</a> | <a href="README.pt.md">Português</a> | <a href="README.ro.md">Română</a> | <a href="README.ru.md">Русский</a> | <strong>简体中文</strong> | <a href="README.ja.md">日本語</a>
 </p>
 
@@ -146,7 +150,7 @@ Aethel 的自主 UNO Action 引擎精准掌控图形几何参数，在调整嵌�
 
 ### 第 1 步：安装扩展包 (`Aethel.oxt`)
 
-从 [GitHub Releases](https://github.com/tonlab-dev/aethel/releases) 下载最新版本的 `Aethel.oxt`。
+从 [GitHub Releases](https://github.com/tonlab-dev/aethel/releases) 下载最新发行版，或直接点击下载 [`Aethel.oxt`（直接下载）](https://github.com/tonlab-dev/aethel/releases/latest/download/Aethel.oxt)。
 
 #### 方法 A：图形界面安装（所有操作系统）
 1. 启动 **LibreOffice Writer** 或 **Calc**。

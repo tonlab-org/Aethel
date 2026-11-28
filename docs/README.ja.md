@@ -19,6 +19,10 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/tonlab-dev/aethel/releases/latest/download/Aethel.oxt"><img src="https://img.shields.io/badge/Download-Aethel.oxt%20v2.0.0-00B4D8?style=for-the-badge&logo=libreoffice&logoColor=white" alt="Download Aethel.oxt v2.0.0" /></a>&nbsp;&nbsp;<a href="https://github.com/tonlab-dev/aethel/releases"><img src="https://img.shields.io/badge/All%20Releases-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="All Releases" /></a>
+</p>
+
+<p align="center">
   🌐 <a href="../README.md">English</a> | <a href="README.de.md">Deutsch</a> | <a href="README.fr.md">Français</a> | <a href="README.es.md">Español</a> | <a href="README.it.md">Italiano</a> | <a href="README.pt.md">Português</a> | <a href="README.ro.md">Română</a> | <a href="README.ru.md">Русский</a> | <a href="README.zh.md">简体中文</a> | <strong>日本語</strong>
 </p>
 
@@ -134,7 +138,7 @@ Aethel の自律 UNO Action エンジンは画像の幾何学属性を精密に�
   - `Selected`：選択中のテキストやセル範囲のみを対象に処理。
   - `Entire Doc`：文書全体を読み込み、包括的な要約を作成。
   - `Smart RAG`：大容量ファイルから関連箇所を瞬時に検索して抽出。
-- **コンテキスト容量スライダー：** `1k` から `32k` トークンまで自在に設定、応答生成に必要なヘッドルームを常時確保。
+- **コンテキスト容量スライダー：** `1k` から `32k` トークンまで自在に設定、応答生成に必要なヘッドルームを常时確保。
 - **ドキュメント単位の分離メモリ：** ファイル固有の UID に基づき、会話履歴を完全に分離して管理。
 - **9 言語ネイティブ UI：** 日本語、英語、ドイツ語、フランス語、スペイン語、イタリア語、ポルトガル語、ルーマニア語、ロシア語に対応し、リアルタイム切り替えが可能。
 - **完全なクラウド非依存：** バックエンドは 100% Python 3 標準ライブラリのみで構成（`pip` による追加パッケージ不要、外部バイナリ不要、テレメトリ収集一切なし）。
@@ -146,7 +150,7 @@ Aethel の自律 UNO Action エンジンは画像の幾何学属性を精密に�
 
 ### ステップ 1: 拡張機能 (`Aethel.oxt`) のインストール
 
-[GitHub Releases](https://github.com/tonlab-dev/aethel/releases) から最新の `Aethel.oxt` をダウンロードします。
+最新の [`Aethel.oxt`（直接ダウンロード）](https://github.com/tonlab-dev/aethel/releases/latest/download/Aethel.oxt) をダウンロードするか、[GitHub Releases](https://github.com/tonlab-dev/aethel/releases) で全バージョンを確認します。
 
 #### 方法 A: GUI インストール（全プラットフォーム対応）
 1. **LibreOffice Writer** または **Calc** を起動します。
