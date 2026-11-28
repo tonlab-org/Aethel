@@ -18,7 +18,7 @@ The Aethel sidebar gives you instant control over how your AI assistant interact
 |                                                              |
 | Context: ( ) Selected   ( ) Entire Doc   ( ) Smart RAG       |
 |                                                              |
-| Max Context: [======|----------------]  8k (1k - 32k)         |
+| Max Context: [======|----------------]  8k (1k - 32k)        |
 |                                                              |
 | Model: [ qwen3-vl:8b-instruct                     v ]        |
 |                                                              |
